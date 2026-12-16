@@ -1,5 +1,8 @@
 #!/usr/bin/env node
 import { Command } from "commander";
+import { registerRenameCommand } from "./commands/rename.js";
+import { registerReplaceCommand } from "./commands/replace.js";
+import { registerStatsCommand } from "./commands/stats.js";
 
 const program = new Command();
 
@@ -15,5 +18,9 @@ program
   .action((options: { name: string }) => {
     console.log(`Hello, ${options.name}!`);
   });
+
+registerRenameCommand(program);
+registerReplaceCommand(program);
+registerStatsCommand(program);
 
 program.parse();
