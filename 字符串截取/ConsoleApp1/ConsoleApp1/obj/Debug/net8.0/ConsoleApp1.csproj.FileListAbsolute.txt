@@ -1,0 +1,16 @@
+F:\Git_File\字符串截取\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.exe
+F:\Git_File\字符串截取\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.deps.json
+F:\Git_File\字符串截取\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.runtimeconfig.json
+F:\Git_File\字符串截取\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.dll
+F:\Git_File\字符串截取\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.pdb
+F:\Git_File\字符串截取\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+F:\Git_File\字符串截取\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfoInputs.cache
+F:\Git_File\字符串截取\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfo.cs
+F:\Git_File\字符串截取\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+F:\Git_File\字符串截取\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.dll
+F:\Git_File\字符串截取\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\refint\ConsoleApp1.dll
+F:\Git_File\字符串截取\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.pdb
+F:\Git_File\字符串截取\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.genruntimeconfig.cache
+F:\Git_File\字符串截取\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ref\ConsoleApp1.dll
+F:\Git_File\字符串截取\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.runtimeconfig.dev.json
+F:\Git_File\字符串截取\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleA.CB28C8CC.Up2Date

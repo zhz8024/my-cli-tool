@@ -1,0 +1,16 @@
+f:\Git_File\字符串截取\WinformApp\winformLoginDemo\bin\Debug\net11.0-windows\winformLoginDemo.exe
+F:\Git_File\字符串截取\WinformApp\winformLoginDemo\bin\Debug\net11.0-windows\winformLoginDemo.deps.json
+F:\Git_File\字符串截取\WinformApp\winformLoginDemo\bin\Debug\net11.0-windows\winformLoginDemo.runtimeconfig.json
+F:\Git_File\字符串截取\WinformApp\winformLoginDemo\bin\Debug\net11.0-windows\winformLoginDemo.runtimeconfig.dev.json
+f:\Git_File\字符串截取\WinformApp\winformLoginDemo\bin\Debug\net11.0-windows\winformLoginDemo.dll
+f:\Git_File\字符串截取\WinformApp\winformLoginDemo\bin\Debug\net11.0-windows\winformLoginDemo.pdb
+f:\Git_File\字符串截取\WinformApp\winformLoginDemo\obj\Debug\net11.0-windows\winformLoginDemo.GeneratedMSBuildEditorConfig.editorconfig
+f:\Git_File\字符串截取\WinformApp\winformLoginDemo\obj\Debug\net11.0-windows\winformLoginDemo.AssemblyInfoInputs.cache
+f:\Git_File\字符串截取\WinformApp\winformLoginDemo\obj\Debug\net11.0-windows\winformLoginDemo.AssemblyInfo.cs
+f:\Git_File\字符串截取\WinformApp\winformLoginDemo\obj\Debug\net11.0-windows\winformLoginDemo.csproj.CoreCompileInputs.cache
+f:\Git_File\字符串截取\WinformApp\winformLoginDemo\obj\Debug\net11.0-windows\winformLoginDemo.dll
+f:\Git_File\字符串截取\WinformApp\winformLoginDemo\obj\Debug\net11.0-windows\refint\winformLoginDemo.dll
+f:\Git_File\字符串截取\WinformApp\winformLoginDemo\obj\Debug\net11.0-windows\winformLoginDemo.pdb
+F:\Git_File\字符串截取\WinformApp\winformLoginDemo\obj\Debug\net11.0-windows\winformLoginDemo.genruntimeconfig.cache
+F:\Git_File\字符串截取\WinformApp\winformLoginDemo\obj\Debug\net11.0-windows\ref\winformLoginDemo.dll
+F:\Git_File\字符串截取\WinformApp\winformLoginDemo\obj\Debug\net11.0-windows\winformL.F3942310.Up2Date
